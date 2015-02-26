@@ -5,7 +5,7 @@ Extend linux/initrd command to load newer kernel (3.9 above) above 4G.
 Need to use loadmemmax in grub.cfg to enable it, otherwise kernel/initrd
 will still be loaded under 4G.
 
-same grub.cfg
+sample grub.cfg
 
 menuentry "testlinux 64bit entry serial" {
   loadmemmax 0x1ffffffff
