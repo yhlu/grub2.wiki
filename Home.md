@@ -1,6 +1,6 @@
-<p>Welcome to the grub2 extension wiki!</p>
+<p>Welcome to the grub2 x86 load high extension wiki!</p>
 
-<p>Extend linux/initrd command to load newer kernel (3.9 above) above 4G.</p>
+<p>Extend linux/initrd command to load v3.9 above kernel initrd above 4G.</p>
 
 <p>Need to use loadmemmax in grub.cfg to enable it, otherwise kernel/initrd
 will still be loaded under 4G.</p>
